@@ -1,9 +1,9 @@
-import { Coffee, Share2, Link2 } from 'lucide-react';
+import { Coffee, Camera, MessageCircle, Globe } from 'lucide-react';
 
 const socialLinks = [
-  { icon: Share2, href: '#', label: 'Instagram' },
-  { icon: Link2, href: '#', label: 'Facebook' },
-  { icon: Share2, href: '#', label: 'Twitter' },
+  { icon: Camera, href: '#', label: 'Instagram' },
+  { icon: MessageCircle, href: '#', label: 'Facebook' },
+  { icon: Globe, href: '#', label: 'Twitter' },
 ];
 
 export default function Footer() {
